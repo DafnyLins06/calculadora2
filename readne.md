@@ -1,1 +1,3 @@
-# projeto Calculadora
+# projeto Calculadora cientifica
+
+criado por Dafny
